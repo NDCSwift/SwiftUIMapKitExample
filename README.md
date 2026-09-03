@@ -1,3 +1,12 @@
+> [!WARNING]
+> **This repo is outdated and no longer maintained.**
+> It targets the iOS 17 SwiftUI MapKit API (`MapMarker`, `MapAnnotation`).
+> For a current example — live location with `CLLocationUpdate.liveUpdates()`,
+> tap-to-drop destinations, and drawn walking routes with `MKDirections` — see
+> **[MapRouteDemoApp_SwiftUI](https://github.com/NDCSwift/MapRouteDemoApp_SwiftUI)**.
+
+---
+
 # 🗺️ SwiftUI MapKit Example
 
 A SwiftUI app demonstrating the native `Map` view — dropping pins, centering on user location, and customizing map content using the modern SwiftUI MapKit API.
